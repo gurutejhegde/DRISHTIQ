@@ -1,0 +1,9 @@
+bitrate_kbps,buffer_s,chunk_index,download_time_s,estimated_bandwidth_kbps,remaining_budget_bytes,rendition,selected_rendition,size_bytes,ssim,stall_s,status
+1061.7,2.0,0,1.063,2000.0,1831453,480p,,265699,0.991593,0.0,downloaded
+945.9,3.053,1,0.947,2000.0,1594753,480p,,236700,0.990873,0.0,downloaded
+1279.5,3.772,2,1.281,2000.0,1274556,480p,,320197,0.994169,0.0,downloaded
+955.0,4.816,3,0.956,2000.0,1035560,480p,,238996,0.996235,0.0,downloaded
+1002.0,5.813,4,1.003,2000.0,784800,480p,,250760,0.995423,0.0,downloaded
+1546.5,6.265,5,1.548,2000.0,397780,480p,,387020,0.994041,0.0,downloaded
+1234.0,7.03,6,1.235,2000.0,88971,480p,,308809,0.978311,0.0,downloaded
+,,7,,,88971,,480p,,,,budget_exhausted
