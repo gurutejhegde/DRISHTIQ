@@ -45,6 +45,9 @@ data/raw/*
 # Allow lightweight test clips for team testing, ignore full-length movies
 !data/raw/avengers_15s.mp4
 !data/raw/avengers_30s.mp4
+!data/raw/animation_36s_clip.mp4
+!data/raw/podcast_36s_clip.mp4
+!data/raw/short_film_36s.mp4
 
 data/chunks/*
 !data/chunks/.gitkeep
