@@ -59,7 +59,13 @@ def main() -> None:
         default_idx = (
             video_names.index("avengers_15s.mp4") if "avengers_15s.mp4" in video_names else 0
         )
-        chosen_name = st.selectbox("Source video", video_names, index=default_idx)
+        chosen_name = st.selectbox(
+            "Source video / clip to run",
+            video_names,
+            index=default_idx,
+            key="source_video",
+            help="Choose a clip in data/raw. Each clip runs independently.",
+        )
         video_path = next(v for v in videos if v.name == chosen_name)
 
         preset_name = st.selectbox("Batch trace (Tab 2)", list(PRESET_TRACES.keys()), index=0)
